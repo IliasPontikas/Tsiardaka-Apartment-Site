@@ -23,15 +23,15 @@
 | Photos in the gallery | `images/gallery/` + `index.html` | See "Add a photo" below |
 | Colours | `css/style.css` | Top of the file, `:root { --cream ... }` |
 
-## When your Booking.com rating changes (example: 9.4 -> 9.5, 15 -> 17 reviews)
+## When your Booking.com rating changes (example: 9.5 -> 9.6, 19 -> 21 reviews)
 
 Google reads the rating from a hidden data block, so it must be updated too.
 There are **4 places**, all easy to find with Search (Ctrl+Shift+F in VS Code):
 
-1. `index.html` - search `ratingValue` -> change `"9.4"` to the new rating.
-2. `index.html` - search `reviewCount` -> change `"15"` to the new number of reviews.
-3. `index.html` - search `data-target="9.4"` -> change to the new rating (this is the big number in "About").
-4. `js/language-switcher.js` - search `15 κριτικές` and `15 reviews` -> change the number (2 places, one per language).
+1. `index.html` - search `ratingValue` -> change `"9.5"` to the new rating.
+2. `index.html` - search `reviewCount` -> change `"19"` to the new number of reviews.
+3. `index.html` - search `data-target="9.5"` -> change to the new rating (this is the big number in "About").
+4. `js/language-switcher.js` - search `19 κριτικές` and `19 reviews` -> change the number (2 places, one per language).
 
 Then run `python3 tools/build.py`, commit, and push.
 
