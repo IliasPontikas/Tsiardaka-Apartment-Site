@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:17:44.310Z",
+  "updated": "2026-12-08T11:16:23.172Z",
   "source": "MET Norway (CC BY 4.0)",
   "time": [
     "2026-12-08",
@@ -10,20 +10,20 @@
   ],
   "category": [
     "sun",
+    "sun",
     "partly",
     "partly",
-    "partly",
-    "cloud"
+    "partly"
   ],
   "tmax": [
     6,
-    11,
+    12,
+    10,
     9,
-    9,
-    8
+    12
   ],
   "tmin": [
-    -3,
+    0,
     0,
     2,
     1,
