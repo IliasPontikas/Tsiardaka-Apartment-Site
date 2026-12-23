@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:45:18.572Z",
+  "updated": "2026-12-23T10:55:09.835Z",
   "source": "MET Norway (CC BY 4.0)",
   "time": [
     "2026-12-23",
@@ -11,21 +11,21 @@
   "category": [
     "rain",
     "cloud",
-    "partly",
+    "rain",
     "partly",
     "sun"
   ],
   "tmax": [
     9,
-    11,
+    10,
     12,
     9,
     11
   ],
   "tmin": [
-    5,
     7,
-    4,
+    7,
+    3,
     4,
     3
   ]
